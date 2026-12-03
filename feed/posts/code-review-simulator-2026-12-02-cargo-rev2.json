@@ -3,7 +3,7 @@
   "id": "code-review-simulator-2026-12-02-cargo-rev2",
   "title": "What fits in a freight container?",
   "project": "Code Review Simulator",
-  "body": "One container holds a pine crate with zinc corner guards and pinned hinges, a server flight case, cartons and sacks of OpenRoast coffee. The other fits a Kompakt hatchback, with chocks seated against its tires and ratchet straps holding it in place. The container doors now swing clear of the rails.",
+  "body": "One container holds a pine crate with zinc corner guards and pinned hinges, a server flight case, cartons and sacks of OpenRoast coffee. The other fits a Retro Polygon Cruiser, with chocks seated against its tires and ratchet straps holding it in place. The container doors now swing clear of the rails.",
   "status": "wip",
   "tags": [
     "3d-art",
@@ -13,36 +13,36 @@
   "visibility": "public",
   "images": [
     {
-      "id": "01_open_freight",
-      "path": "../media/code-review-simulator-2026-12-02-cargo-rev2/01_open_freight.png",
-      "fileName": "01_open_freight.png",
+      "id": "01_cruiser_and_cargo",
+      "path": "../media/code-review-simulator-2026-12-02-cargo-rev2/01_cruiser_and_cargo.png",
+      "fileName": "01_cruiser_and_cargo.png",
       "contentType": "image/png",
       "caption": "",
-      "alt": "Two open ISO freight containers, one packed with mixed cargo and the other holding a Kompakt."
+      "alt": "Two open ISO freight containers, one packed with mixed cargo and the other holding a Retro Polygon Cruiser."
     },
     {
-      "id": "02_cargo_hardware",
-      "path": "../media/code-review-simulator-2026-12-02-cargo-rev2/02_cargo_hardware.png",
-      "fileName": "02_cargo_hardware.png",
+      "id": "02_cargo_hardware_cruiser",
+      "path": "../media/code-review-simulator-2026-12-02-cargo-rev2/02_cargo_hardware_cruiser.png",
+      "fileName": "02_cargo_hardware_cruiser.png",
       "contentType": "image/png",
       "caption": "",
       "alt": "A reinforced pine crate with amber straps beside a server flight case, a carton, and a pallet of OpenRoast coffee sacks."
     },
     {
-      "id": "03_secured_kompakt",
-      "path": "../media/code-review-simulator-2026-12-02-cargo-rev2/03_secured_kompakt.png",
-      "fileName": "03_secured_kompakt.png",
+      "id": "03_secured_cruiser",
+      "path": "../media/code-review-simulator-2026-12-02-cargo-rev2/03_secured_cruiser.png",
+      "fileName": "03_secured_cruiser.png",
       "contentType": "image/png",
       "caption": "",
-      "alt": "A Kompakt hatchback secured inside a red container on its wood deck."
+      "alt": "The cream Retro Polygon Cruiser secured on the wooden deck of a red shipping container."
     },
     {
-      "id": "04_wheel_and_tie_down",
-      "path": "../media/code-review-simulator-2026-12-02-cargo-rev2/04_wheel_and_tie_down.png",
-      "fileName": "04_wheel_and_tie_down.png",
+      "id": "04_cruiser_wheel_and_tie_down",
+      "path": "../media/code-review-simulator-2026-12-02-cargo-rev2/04_cruiser_wheel_and_tie_down.png",
+      "fileName": "04_cruiser_wheel_and_tie_down.png",
       "contentType": "image/png",
       "caption": "",
-      "alt": "The Kompakt’s mounted front tire, rubber chock, and yellow ratchet strap beside the floor anchor."
+      "alt": "The cruiser’s front tire, rubber chock, and yellow ratchet strap beside the floor anchor."
     }
   ],
   "videos": []
