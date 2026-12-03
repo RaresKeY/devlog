@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "code-review-simulator-2026-12-02-doors-rev2",
+  "title": "A view through the door",
+  "project": "Code Review Simulator",
+  "body": "Step sideways at a windowed door and the scene behind the glass shifts with you. Open the door and the doorway updates with your viewpoint. In the apartment, sunlight reaches through the open frame.",
+  "status": "wip",
+  "tags": [
+    "CodeReviewSimulator",
+    "EnvironmentArt"
+  ],
+  "createdAt": "2026-12-03T14:50:00+01:00",
+  "visibility": "public",
+  "images": [
+    {
+      "id": "door_closed",
+      "path": "../media/code-review-simulator-2026-12-02-doors-rev2/door_closed.png",
+      "fileName": "door_closed.png",
+      "contentType": "image/png",
+      "caption": "",
+      "alt": "A closed red service door and the offset interior visible through the glazing."
+    },
+    {
+      "id": "door_open",
+      "path": "../media/code-review-simulator-2026-12-02-doors-rev2/door_open.png",
+      "fileName": "door_open.png",
+      "contentType": "image/png",
+      "caption": "",
+      "alt": "The same service door open toward a stocked receiving bay."
+    },
+    {
+      "id": "apartment_sunlight",
+      "path": "../media/code-review-simulator-2026-12-02-doors-rev2/apartment_sunlight.png",
+      "fileName": "apartment_sunlight.png",
+      "contentType": "image/png",
+      "caption": "",
+      "alt": "Warm sunlight reaches across the apartment floor through the open front door."
+    }
+  ],
+  "videos": [
+    {
+      "id": "doors_apartment_1080p",
+      "path": "../media/code-review-simulator-2026-12-02-doors-rev2/doors_apartment_1080p.mp4",
+      "fileName": "doors_apartment_1080p.mp4",
+      "contentType": "video/mp4",
+      "caption": "A sideways pass at the service door, followed by sunlight crossing the apartment floor.",
+      "hasAudio": false
+    }
+  ]
+}
