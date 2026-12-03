@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "code-review-simulator-2026-12-02-console",
+  "title": "The console is one tilde away",
+  "project": "Code Review Simulator",
+  "body": "The developer command console opens with the tilde or backtick key after you enable it in Settings → Developer. The prompt stays focused while you inspect output. It supports completion, history and copyable scrollback.",
+  "status": "wip",
+  "tags": [
+    "CodeReviewSimulator",
+    "DevTools"
+  ],
+  "createdAt": "2026-12-03T19:50:00+01:00",
+  "visibility": "public",
+  "images": [
+    {
+      "id": "dev_terminal_focus",
+      "path": "../media/code-review-simulator-2026-12-02-console/dev_terminal_focus.png",
+      "fileName": "dev_terminal_focus.png",
+      "contentType": "image/png",
+      "caption": "",
+      "alt": "The developer console over the game with the terminal prompt focused."
+    }
+  ],
+  "videos": []
+}
