@@ -503,8 +503,10 @@ function createMedia(post) {
       video.preload = mediaObserver ? "none" : "metadata";
       mediaObserver?.observe(video);
       if (item.poster) video.poster = mediaUrl(post.id, item.poster);
-      video.setAttribute("aria-label", item.caption);
-      figure.append(video, makeCaption(item.caption));
+      const caption = item.caption.trim();
+      video.setAttribute("aria-label", caption || post.title);
+      figure.append(video);
+      if (caption) figure.append(makeCaption(item.caption));
     }
     gallery.append(figure);
   });

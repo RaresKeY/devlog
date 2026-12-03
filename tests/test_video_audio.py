@@ -29,6 +29,11 @@ class VideoAudioTests(unittest.TestCase):
             with self.subTest(value=value):
                 self.assertTrue(any("hasAudio must be a boolean" in error for error in self.validate(value)))
 
+    def test_video_caption_allows_empty_text_and_requires_a_string(self):
+        for caption in ("", " \t", "A caption"):
+            self.assertEqual(self.validate(caption, "caption"), [])
+        self.assertTrue(any("has no caption" in error for error in self.validate(None, "caption")))
+
     def test_optional_loop_flag_accepts_booleans_and_legacy_omission(self):
         for value in (True, False, "omitted"):
             self.assertEqual(self.validate(value, "loop"), [])

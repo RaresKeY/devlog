@@ -3,7 +3,7 @@
   "id": "code-review-simulator-2026-12-02-voices-rev2",
   "title": "Uncle Ray’s delivery call",
   "project": "Code Review Simulator",
-  "body": "Uncle Ray’s field-phone call is voiced and captioned, with one line shown at a time. He asks you to haul three crates from the Quartz Mart loading curb to his yard by Harbor Motor Works for $120.",
+  "body": "Uncle Ray calls on the field phone. He asks you to haul three crates from the Quartz Mart loading curb to his yard by Harbor Motor Works for $120.",
   "status": "wip",
   "tags": [
     "audio",
@@ -12,24 +12,16 @@
   ],
   "createdAt": "2026-12-03T16:50:00+01:00",
   "visibility": "public",
-  "images": [
-    {
-      "id": "uncle-ray-field-phone",
-      "path": "../media/code-review-simulator-2026-12-02-voices-rev2/uncle-ray-field-phone.png",
-      "fileName": "uncle-ray-field-phone.png",
-      "contentType": "image/png",
-      "caption": "",
-      "alt": "The field phone shows Uncle Ray’s delivery quest and its call replay button."
-    }
-  ],
+  "images": [],
   "videos": [
     {
       "id": "uncle-ray-delivery-briefing",
-      "path": "../media/code-review-simulator-2026-12-02-voices-rev2/uncle-ray-delivery-briefing.mp4",
-      "fileName": "uncle-ray-delivery-briefing.mp4",
+      "path": "../media/code-review-simulator-2026-12-02-voices-rev2/uncle-ray-full-handset.mp4",
+      "fileName": "uncle-ray-full-handset.mp4",
       "contentType": "video/mp4",
-      "caption": "All five lines of Uncle Ray’s first delivery call, with the in-game captions.",
+      "caption": "",
       "hasAudio": true
     }
-  ]
+  ],
+  "featuredVideo": true
 }

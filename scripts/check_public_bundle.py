@@ -523,7 +523,7 @@ def validate_media_item(
     if not isinstance(item.get("id"), str) or not item["id"].strip():
         failures.append(f"{label} has no ID")
     text_key = "alt" if kind == "image" else "caption"
-    if not isinstance(item.get(text_key), str) or not item[text_key].strip():
+    if not isinstance(item.get(text_key), str) or (kind == "image" and not item[text_key].strip()):
         failures.append(f"{label} has no {text_key}")
     if kind == "image" and "caption" in item:
         if not isinstance(item["caption"], str) or len(item["caption"]) > 240:
