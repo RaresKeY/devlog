@@ -43,8 +43,9 @@
       "path": "../media/code-review-simulator-2026-12-02-trash-truck-rev2/truck-lift-1080.mp4",
       "fileName": "truck-lift-1080.mp4",
       "contentType": "video/mp4",
-      "caption": "A full curbside lift, tip and return, followed by the live cab view of the hopper cycle.",
+      "caption": "",
       "hasAudio": false
     }
-  ]
+  ],
+  "featuredVideo": true
 }

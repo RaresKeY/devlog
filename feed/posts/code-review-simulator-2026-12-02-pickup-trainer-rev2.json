@@ -36,14 +36,6 @@
       "contentType": "image/png",
       "caption": "",
       "alt": "A front-quarter view of the trainer in flight with its propeller visibly sweeping."
-    },
-    {
-      "id": "pickup-course",
-      "path": "../media/code-review-simulator-2026-12-02-pickup-trainer-rev2/pickup-course.png",
-      "fileName": "pickup-course.png",
-      "contentType": "image/png",
-      "caption": "",
-      "alt": "The pickup driving the suspension course with cargo in its bed."
     }
   ],
   "videos": [
