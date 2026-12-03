@@ -48,11 +48,11 @@
   ],
   "videos": [
     {
-      "id": "pickup-and-flight-1080",
-      "path": "../media/code-review-simulator-2026-12-02-pickup-trainer-rev2/pickup-and-flight-1080.mp4",
-      "fileName": "pickup-and-flight-1080.mp4",
+      "id": "pickup-and-trainer-cockpit-1080",
+      "path": "../media/code-review-simulator-2026-12-02-pickup-trainer-rev2/pickup-and-trainer-cockpit-1080.mp4",
+      "fileName": "pickup-and-trainer-cockpit-1080.mp4",
       "contentType": "video/mp4",
-      "caption": "The pickup on the suspension course, followed by cockpit and exterior views of the Q-180 in flight.",
+      "caption": "From the driver’s seat, watch the pickup accelerate, steer, shift and brake. In the Q-180, the attitude indicator and vertical-speed needle follow a climbing turn, a left bank and the return to level flight.",
       "hasAudio": true
     }
   ],
