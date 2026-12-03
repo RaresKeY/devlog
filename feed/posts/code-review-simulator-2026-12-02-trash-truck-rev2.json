@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "code-review-simulator-2026-12-02-trash-truck-rev2",
+  "title": "One cart on the route",
+  "project": "Code Review Simulator",
+  "body": "The side arm telescopes as it lifts the curbside cart over the hopper lip. The bags release once the cart clears the rim and reaches the hopper opening.\n\nThe arm retracts as it comes down. From inside the cab, the hopper and grabber camera feeds show the load and compactor stroke.",
+  "status": "wip",
+  "tags": [
+    "animation",
+    "simulation"
+  ],
+  "createdAt": "2026-12-03T10:50:00+01:00",
+  "visibility": "public",
+  "images": [
+    {
+      "id": "truck-at-the-curb",
+      "path": "../media/code-review-simulator-2026-12-02-trash-truck-rev2/truck-at-the-curb.png",
+      "fileName": "truck-at-the-curb.png",
+      "contentType": "image/png",
+      "caption": "",
+      "alt": "The sanitation side-loader beside a curbside cart as the grabber reaches out."
+    },
+    {
+      "id": "cart-clears-the-hopper",
+      "path": "../media/code-review-simulator-2026-12-02-trash-truck-rev2/cart-clears-the-hopper.png",
+      "fileName": "cart-clears-the-hopper.png",
+      "contentType": "image/png",
+      "caption": "",
+      "alt": "The extended forearm raises the cart above the hopper’s curb-side rim."
+    },
+    {
+      "id": "hopper-camera-in-cab",
+      "path": "../media/code-review-simulator-2026-12-02-trash-truck-rev2/hopper-camera-in-cab.png",
+      "fileName": "hopper-camera-in-cab.png",
+      "contentType": "image/png",
+      "caption": "",
+      "alt": "The truck cab with live grabber and hopper views in its work displays."
+    }
+  ],
+  "videos": [
+    {
+      "id": "truck-lift-1080",
+      "path": "../media/code-review-simulator-2026-12-02-trash-truck-rev2/truck-lift-1080.mp4",
+      "fileName": "truck-lift-1080.mp4",
+      "contentType": "video/mp4",
+      "caption": "A full curbside lift, tip and return, followed by the live cab view of the hopper cycle.",
+      "hasAudio": false
+    }
+  ]
+}
