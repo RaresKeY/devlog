@@ -11,6 +11,7 @@
   ],
   "createdAt": "2026-12-03T14:50:00+01:00",
   "visibility": "public",
+  "featuredVideo": true,
   "images": [
     {
       "id": "door_closed",
@@ -43,7 +44,7 @@
       "path": "../media/code-review-simulator-2026-12-02-doors-rev2/doors_apartment_1080p.mp4",
       "fileName": "doors_apartment_1080p.mp4",
       "contentType": "video/mp4",
-      "caption": "A sideways pass at the service door, followed by sunlight crossing the apartment floor.",
+      "caption": "",
       "hasAudio": false
     }
   ]
