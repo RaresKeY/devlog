@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "code-review-simulator-2026-12-02-fields-rev2",
+  "title": "Wheat all the way to the horizon",
+  "project": "Code Review Simulator",
+  "body": "We smoothed the wheat canopy’s transition into the distance and kept the stubble continuous beneath the hay bales. Canola and clover add two distinct field covers.",
+  "status": "wip",
+  "tags": [
+    "CodeReviewSimulator",
+    "EnvironmentArt"
+  ],
+  "createdAt": "2026-12-03T15:50:00+01:00",
+  "visibility": "public",
+  "images": [
+    {
+      "id": "wheat_bales",
+      "path": "../media/code-review-simulator-2026-12-02-fields-rev2/wheat_bales.png",
+      "fileName": "wheat_bales.png",
+      "contentType": "image/png",
+      "caption": "",
+      "alt": "Hay bales among golden wheat and the field’s distant canopy."
+    },
+    {
+      "id": "field_canola",
+      "path": "../media/code-review-simulator-2026-12-02-fields-rev2/field_canola.png",
+      "fileName": "field_canola.png",
+      "contentType": "image/png",
+      "caption": "",
+      "alt": "Flowering ground cover between the stalks in the east canola parcel."
+    },
+    {
+      "id": "field_clover",
+      "path": "../media/code-review-simulator-2026-12-02-fields-rev2/field_clover.png",
+      "fileName": "field_clover.png",
+      "contentType": "image/png",
+      "caption": "",
+      "alt": "Clover blossoms dot the green ground cover."
+    }
+  ],
+  "videos": [
+    {
+      "id": "wheat_1080p",
+      "path": "../media/code-review-simulator-2026-12-02-fields-rev2/wheat_1080p.mp4",
+      "fileName": "wheat_1080p.mp4",
+      "contentType": "video/mp4",
+      "caption": "A slow camera pass above the wheat descends toward the hay bales.",
+      "hasAudio": false
+    }
+  ]
+}

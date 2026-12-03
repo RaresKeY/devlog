@@ -4,6 +4,14 @@
   "branch": "main",
   "posts": [
     {
+      "id": "code-review-simulator-2026-12-02-fields-rev2",
+      "path": "posts/code-review-simulator-2026-12-02-fields-rev2.json",
+      "title": "Wheat all the way to the horizon",
+      "project": "Code Review Simulator",
+      "status": "wip",
+      "createdAt": "2026-12-03T15:50:00+01:00"
+    },
+    {
       "id": "code-review-simulator-2026-12-02-doors-rev2",
       "path": "posts/code-review-simulator-2026-12-02-doors-rev2.json",
       "title": "A view through the door",
