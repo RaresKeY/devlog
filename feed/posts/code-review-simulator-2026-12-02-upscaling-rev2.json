@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "code-review-simulator-2026-12-02-upscaling-rev2",
+  "title": "Reading distant detail in the rendering lab",
+  "project": "Code Review Simulator",
+  "body": "The updated comparison shows the same Quartz City street from a fixed camera in three real hardware captures, so you can compare storefront lettering and slanted roof and window trim at identical pixel coordinates. Native rendering uses 1920×1080 internally, while FSR 2.2 Quality and NVIDIA DLSS Quality each render at a measured 1286×723 before reconstructing to 1920×1080. The labeled zoom board and three clean, HUD-free full captures show the results, though moving traffic differs between the full images.",
+  "status": "wip",
+  "tags": [
+    "godot",
+    "performance",
+    "tooling"
+  ],
+  "createdAt": "2026-12-03T17:50:00+01:00",
+  "visibility": "public",
+  "images": [
+    {
+      "id": "storefront-detail-comparison",
+      "path": "../media/code-review-simulator-2026-12-02-upscaling-rev2/storefront-detail-comparison.png",
+      "fileName": "storefront-detail-comparison.png",
+      "contentType": "image/png",
+      "caption": "",
+      "alt": "Three matching enlarged crops of storefront lettering and roof trim. Columns show native rendering, FSR 2.2 Quality, and DLSS Quality."
+    },
+    {
+      "id": "native",
+      "path": "../media/code-review-simulator-2026-12-02-upscaling-rev2/native.png",
+      "fileName": "native.png",
+      "contentType": "image/png",
+      "caption": "",
+      "alt": "Quartz City storefronts and rooflines rendered natively at 1920 by 1080."
+    },
+    {
+      "id": "fsr-2-quality",
+      "path": "../media/code-review-simulator-2026-12-02-upscaling-rev2/fsr-2-quality.png",
+      "fileName": "fsr-2-quality.png",
+      "contentType": "image/png",
+      "caption": "",
+      "alt": "The same Quartz City camera using FSR 2.2 Quality to scale from 1286 by 723 to 1920 by 1080."
+    },
+    {
+      "id": "dlss-quality",
+      "path": "../media/code-review-simulator-2026-12-02-upscaling-rev2/dlss-quality.png",
+      "fileName": "dlss-quality.png",
+      "contentType": "image/png",
+      "caption": "",
+      "alt": "The same Quartz City camera using DLSS Quality at the same internal and output resolutions."
+    }
+  ],
+  "videos": []
+}

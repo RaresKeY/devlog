@@ -4,6 +4,14 @@
   "branch": "main",
   "posts": [
     {
+      "id": "code-review-simulator-2026-12-02-upscaling-rev2",
+      "path": "posts/code-review-simulator-2026-12-02-upscaling-rev2.json",
+      "title": "Reading distant detail in the rendering lab",
+      "project": "Code Review Simulator",
+      "status": "wip",
+      "createdAt": "2026-12-03T17:50:00+01:00"
+    },
+    {
       "id": "code-review-simulator-2026-12-02-voices-rev2",
       "path": "posts/code-review-simulator-2026-12-02-voices-rev2.json",
       "title": "Uncle Ray’s delivery call",
