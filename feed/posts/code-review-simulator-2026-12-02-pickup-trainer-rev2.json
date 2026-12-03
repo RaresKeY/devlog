@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "code-review-simulator-2026-12-02-pickup-trainer-rev2",
+  "title": "Quartz County by pickup and trainer",
+  "project": "Code Review Simulator",
+  "body": "The pickup has working sunshades and a glovebox. Up in the trainer, the instrument panel gives you a different view of the same county.",
+  "status": "wip",
+  "tags": [
+    "CodeReviewSimulator",
+    "VehicleSim",
+    "FlightSim"
+  ],
+  "createdAt": "2026-12-03T13:50:00+01:00",
+  "visibility": "public",
+  "images": [
+    {
+      "id": "pickup-cab",
+      "path": "../media/code-review-simulator-2026-12-02-pickup-trainer-rev2/pickup-cab.png",
+      "fileName": "pickup-cab.png",
+      "contentType": "image/png",
+      "caption": "",
+      "alt": "The pickup’s driver station with both sun visors stowed."
+    },
+    {
+      "id": "trainer-panel",
+      "path": "../media/code-review-simulator-2026-12-02-pickup-trainer-rev2/trainer-panel.png",
+      "fileName": "trainer-panel.png",
+      "contentType": "image/png",
+      "caption": "",
+      "alt": "The Q-180 instrument panel seen from the pilot’s seat."
+    },
+    {
+      "id": "trainer-propeller",
+      "path": "../media/code-review-simulator-2026-12-02-pickup-trainer-rev2/trainer-propeller.png",
+      "fileName": "trainer-propeller.png",
+      "contentType": "image/png",
+      "caption": "",
+      "alt": "A front-quarter view of the trainer in flight with its propeller visibly sweeping."
+    },
+    {
+      "id": "pickup-course",
+      "path": "../media/code-review-simulator-2026-12-02-pickup-trainer-rev2/pickup-course.png",
+      "fileName": "pickup-course.png",
+      "contentType": "image/png",
+      "caption": "",
+      "alt": "The pickup driving the suspension course with cargo in its bed."
+    }
+  ],
+  "videos": [
+    {
+      "id": "pickup-and-flight-1080",
+      "path": "../media/code-review-simulator-2026-12-02-pickup-trainer-rev2/pickup-and-flight-1080.mp4",
+      "fileName": "pickup-and-flight-1080.mp4",
+      "contentType": "video/mp4",
+      "caption": "The pickup on the suspension course, followed by cockpit and exterior views of the Q-180 in flight.",
+      "hasAudio": true
+    }
+  ]
+}
