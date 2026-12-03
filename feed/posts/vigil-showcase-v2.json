@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "vigil-showcase-v2",
+  "title": "Rebuilding the Vigil frigate from a Tripo model",
+  "project": "Conventional Space Fleet",
+  "body": "From a three-quarter angle, the Vigil looked straight. From directly above, its open bay veered to one side. My guess is that the isometric-style reference threw Tripo off. In an isometric image, parallel rails stay parallel as they recede. If Tripo expected them to converge in the distance like they do in a camera shot, it may have built that difference into the hull.\n\nI checked the textured Tripo variants in Asset Preview and asked Astra to straighten the hull. The rails drifted 7.32 m sideways over 79.5 m. We straightened the rails, squared the crossbeam and levelled the keel. That brought the drift below a millimetre and kept all 239,344 triangles and the original texture coordinates.\n\nWe built one editable drive for the four stern sockets and one turret for the two bow mounts. The CAD bridge follows the sloped amber windows of the Tripo model. At 0:55 you can see the solar-system hologram on the plotting table through the glass. The radar sweeps next, then both turrets turn and tilt to follow one target.\n\nFor the drive flange, I borrowed a technique from the pickup seat in Code Review Simulator. On the seat, we baked the stitched seams into a texture. On Vigil, we baked the ribs and bolts of a 59,068-triangle flange onto a 160-triangle surface so they still catch the light. The baked drive keeps its cooling rings in geometry. The game version carries their detail on a sleeve and keeps the nozzle open. With the original CAD bridge fitted, the whole ship comes to **372,306 triangles** for close-ups, **83,800** for the baked version and **74,452** for the game mesh.\n\nThe CAD rebuild worked particularly well on the Vigil because its boxy hull gave us plenty of sharp angles to work with. In the next devlog, I’ll show how to keep more of the original Tripo model’s smooth curves for a sleeker ship design.\n\n**Tools and credits**\n\n- **References and generation.** Codex ImageGen for the Workshop concept, Nano in Omni Flow for fleet studies, and Tripo Studio for the textured 3D variants.\n- **CAD and materials.** I reviewed the models in Asset Preview and directed Astra in Codex. The local `fleet-cad-skill` and `fleet-material-skill` tools cover editable build123d/OpenCASCADE parts and surface finishes. Blender Cycles and OptiX baked the detail maps.\n- **Film.** Asset Showcase Studio, Godot and FFmpeg. The opening compares earlier Vigils with the Tripo model. The design image in the corner changes with the diagonal wipe.",
+  "status": "build",
+  "tags": [
+    "spacecraft",
+    "3d-art",
+    "asset-pipeline",
+    "materials",
+    "ai-workflow"
+  ],
+  "createdAt": "2026-12-03T20:05:59+01:00",
+  "visibility": "public",
+  "images": [
+    {
+      "id": "image-1",
+      "path": "../media/vigil-showcase-v2/01-lineage-contact-sheet.jpg",
+      "fileName": "01-lineage-contact-sheet.jpg",
+      "contentType": "image/jpeg",
+      "alt": "Four matched quarter views show the October 13 fleet gallery Vigil, the October 15 Workshop CAD model, the December Tripo mesh and the first high-detail CAD refit.",
+      "caption": "Two October models, the textured Tripo hull and the first CAD refit, shown at the same scale."
+    },
+    {
+      "id": "image-2",
+      "path": "../media/vigil-showcase-v2/02-perspective-contact-sheet.jpg",
+      "fileName": "02-perspective-contact-sheet.jpg",
+      "contentType": "image/jpeg",
+      "alt": "Orthographic views of the original and corrected open bay, with reference lines along both rails and the forward crossbeam.",
+      "caption": "Seen from above, the bay drifted 7.32 m over 79.5 m. After correction it drifted less than a millimetre."
+    },
+    {
+      "id": "image-3",
+      "path": "../media/vigil-showcase-v2/03-detail-contact-sheet.jpg",
+      "fileName": "03-detail-contact-sheet.jpg",
+      "contentType": "image/jpeg",
+      "alt": "Matched close-ups of one Vigil stern drive compare modeled flange ribs and bolts with baked flange relief. Both versions show open gaps between the bell’s cooling rings.",
+      "caption": "The same drive at 76,568 and 6,094 triangles. Baked surface maps keep the flange detail, and the cooling rings stay modeled."
+    }
+  ],
+  "videos": [
+    {
+      "id": "video-1",
+      "path": "../media/vigil-showcase-v2/vigil-original-cad-bridge.mp4",
+      "fileName": "vigil-original-cad-bridge.mp4",
+      "contentType": "video/mp4",
+      "caption": "Vigil from the early fleet models to the rebuilt frigate. The bridge close-up starts at 0:52, followed by the radar sweep and turret tracking.",
+      "hasAudio": false,
+      "poster": "../media/vigil-showcase-v2/vigil-poster.jpg"
+    }
+  ],
+  "featuredVideo": true
+}

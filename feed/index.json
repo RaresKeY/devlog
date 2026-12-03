@@ -4,6 +4,14 @@
   "branch": "main",
   "posts": [
     {
+      "id": "vigil-showcase-v2",
+      "path": "posts/vigil-showcase-v2.json",
+      "title": "Rebuilding the Vigil frigate from a Tripo model",
+      "project": "Conventional Space Fleet",
+      "status": "build",
+      "createdAt": "2026-12-03T20:05:59+01:00"
+    },
+    {
       "id": "code-review-simulator-2026-12-02-console",
       "path": "posts/code-review-simulator-2026-12-02-console.json",
       "title": "The console is one tilde away",
