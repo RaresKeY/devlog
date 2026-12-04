@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "code-review-simulator-2026-12-04-glock-range",
+  "title": "Glock Range Sequence",
+  "project": "Code Review Simulator",
+  "body": "A work-in-progress capture from the Code Review Simulator range lab. The side view shows the hand animation alongside the first-person view, and the smoke trail lingers as the pistol turns in the inspection animation.",
+  "tags": [
+    "animation",
+    "effects"
+  ],
+  "status": "wip",
+  "createdAt": "2026-12-04T06:31:13+01:00",
+  "visibility": "public",
+  "images": [],
+  "videos": [
+    {
+      "id": "glock-range-sequence",
+      "fileName": "glock-range-sequence.mp4",
+      "contentType": "video/mp4",
+      "path": "../media/code-review-simulator-2026-12-04-glock-range/glock-range-sequence.mp4",
+      "caption": "First-person and side views, with in-game audio.",
+      "hasAudio": true
+    }
+  ]
+}

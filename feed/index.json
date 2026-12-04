@@ -4,6 +4,14 @@
   "branch": "main",
   "posts": [
     {
+      "id": "code-review-simulator-2026-12-04-glock-range",
+      "path": "posts/code-review-simulator-2026-12-04-glock-range.json",
+      "title": "Glock Range Sequence",
+      "project": "Code Review Simulator",
+      "status": "wip",
+      "createdAt": "2026-12-04T06:31:13+01:00"
+    },
+    {
       "id": "code-review-simulator-2026-12-04-patchport-tr04",
       "path": "posts/code-review-simulator-2026-12-04-patchport-tr04.json",
       "title": "Patchport TR-04 punch clock",
