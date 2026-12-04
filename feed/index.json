@@ -4,6 +4,14 @@
   "branch": "main",
   "posts": [
     {
+      "id": "code-review-simulator-2026-12-04-patchport-tr04",
+      "path": "posts/code-review-simulator-2026-12-04-patchport-tr04.json",
+      "title": "Patchport TR-04 punch clock",
+      "project": "Code Review Simulator",
+      "status": "wip",
+      "createdAt": "2026-12-04T01:57:11+01:00"
+    },
+    {
       "id": "vigil-showcase-v2",
       "path": "posts/vigil-showcase-v2.json",
       "title": "Rebuilding the Vigil frigate from a Tripo model",

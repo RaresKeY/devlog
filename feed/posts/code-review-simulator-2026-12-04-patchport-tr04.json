@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "code-review-simulator-2026-12-04-patchport-tr04",
+  "title": "Patchport TR-04 punch clock",
+  "project": "Code Review Simulator",
+  "body": "The clock stamps a time card.",
+  "tags": [
+    "animation"
+  ],
+  "status": "wip",
+  "createdAt": "2026-12-04T01:57:11+01:00",
+  "visibility": "public",
+  "images": [],
+  "videos": [
+    {
+      "id": "patchport-tr04",
+      "fileName": "patchport-tr04.mp4",
+      "path": "../media/code-review-simulator-2026-12-04-patchport-tr04/patchport-tr04.mp4",
+      "contentType": "video/mp4",
+      "caption": "Patchport Unit 04",
+      "poster": "../media/code-review-simulator-2026-12-04-patchport-tr04/patchport-tr04.jpg",
+      "hasAudio": true
+    }
+  ]
+}
