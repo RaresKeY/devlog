@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "code-review-simulator-2026-12-05-vela-gt",
+  "title": "Vela GT",
+  "project": "Code Review Simulator",
+  "body": "The luxury car of Quartz County in Code Review Simulator.",
+  "tags": [
+    "3d-art"
+  ],
+  "status": "wip",
+  "createdAt": "2026-12-05T18:00:00+01:00",
+  "visibility": "public",
+  "images": [
+    {
+      "id": "vela-gt",
+      "path": "../media/code-review-simulator-2026-12-05-vela-gt/vela-gt.png",
+      "fileName": "vela-gt.png",
+      "contentType": "image/png",
+      "alt": "Dark blue Vela GT coupe with a tan interior, seen from the front three-quarter angle.",
+      "caption": ""
+    }
+  ],
+  "videos": []
+}

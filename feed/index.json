@@ -4,6 +4,14 @@
   "branch": "main",
   "posts": [
     {
+      "id": "code-review-simulator-2026-12-05-vela-gt",
+      "path": "posts/code-review-simulator-2026-12-05-vela-gt.json",
+      "title": "Vela GT",
+      "project": "Code Review Simulator",
+      "status": "wip",
+      "createdAt": "2026-12-05T18:00:00+01:00"
+    },
+    {
       "id": "code-review-simulator-2026-12-04-glock-range",
       "path": "posts/code-review-simulator-2026-12-04-glock-range.json",
       "title": "Glock Range Sequence",
