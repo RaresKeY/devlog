@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "code-review-simulator-2026-12-07-qh400",
+  "title": "Quartz County QH-400",
+  "project": "Code Review Simulator",
+  "body": "A preview of the QH-400 rescue helicopter with its cockpit door open, landing lights on and instrument panel in view.",
+  "status": "wip",
+  "tags": [
+    "3d-art"
+  ],
+  "createdAt": "2026-12-07T00:22:37+01:00",
+  "visibility": "public",
+  "images": [
+    {
+      "id": "qh400-preview",
+      "fileName": "qh400-preview.png",
+      "path": "../media/code-review-simulator-2026-12-07-qh400/qh400-preview.png",
+      "contentType": "image/png",
+      "alt": "Four views of the orange QH-400 helicopter showing the exterior, an open cockpit door, landing lights and a close-up of the instrument panel.",
+      "caption": ""
+    }
+  ],
+  "videos": []
+}
