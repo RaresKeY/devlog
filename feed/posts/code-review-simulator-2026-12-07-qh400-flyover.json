@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "code-review-simulator-2026-12-07-qh400-flyover",
+  "title": "Taking the QH-400 up over Quartz County",
+  "project": "Code Review Simulator",
+  "body": "The QH-400 is flyable from South Bay Airfield in our Quartz County development build. This flight starts on the apron, switches to the pilot seat after takeoff, then pulls back outside for a bank over the county.\n\nThe rotor and turbine switch to the muffled cabin mix right at the cut. Both views share the flight lab's right-click zoom.",
+  "status": "wip",
+  "tags": [
+    "gameplay",
+    "simulation",
+    "audio"
+  ],
+  "createdAt": "2026-12-07T18:00:00+01:00",
+  "visibility": "public",
+  "images": [],
+  "videos": [
+    {
+      "id": "qh400-flyover",
+      "fileName": "qh400-flyover.mp4",
+      "path": "../media/code-review-simulator-2026-12-07-qh400-flyover/qh400-flyover.mp4",
+      "contentType": "video/mp4",
+      "caption": "Takeoff at South Bay Airfield, a view from the QH-400 pilot seat, and an exterior pass over Quartz County.",
+      "poster": "../media/code-review-simulator-2026-12-07-qh400-flyover/qh400-flyover.jpg",
+      "hasAudio": true
+    }
+  ]
+}
