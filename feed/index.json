@@ -4,6 +4,14 @@
   "branch": "main",
   "posts": [
     {
+      "id": "3d-art-2026-12-09-new-vehicles",
+      "path": "posts/3d-art-2026-12-09-new-vehicles.json",
+      "title": "Four new vehicle models",
+      "project": "3D Art",
+      "status": "wip",
+      "createdAt": "2026-12-09T10:21:46+01:00"
+    },
+    {
       "id": "code-review-simulator-2026-12-07-qh400-flyover",
       "path": "posts/code-review-simulator-2026-12-07-qh400-flyover.json",
       "title": "Taking the QH-400 up over Quartz County",

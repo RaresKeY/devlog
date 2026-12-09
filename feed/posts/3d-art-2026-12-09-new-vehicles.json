@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "3d-art-2026-12-09-new-vehicles",
+  "title": "Four new vehicle models",
+  "project": "3D Art",
+  "body": "Four new vehicle models with close-up detail views: the S70 skid-steer, Class-1 Baja buggy, Ridge-10 hang glider and Aerion S18 sailplane. Each sheet pairs a studio hero render with articulation, collision, rigging, suspension or cockpit breakdowns.",
+  "status": "wip",
+  "tags": [
+    "3d-art"
+  ],
+  "createdAt": "2026-12-09T10:21:46+01:00",
+  "visibility": "public",
+  "images": [
+    {
+      "id": "s70-skidsteer",
+      "fileName": "01-s70-skidsteer.png",
+      "path": "../media/3d-art-2026-12-09-new-vehicles/01-s70-skidsteer.png",
+      "contentType": "image/png",
+      "alt": "Four-panel studio sheet of the S70 compact skid-steer showing the front three-quarter view alongside raised boom articulation, hollow bucket collision and tyre deflation close-ups.",
+      "caption": ""
+    },
+    {
+      "id": "baja-buggy",
+      "fileName": "02-baja-buggy.png",
+      "path": "../media/3d-art-2026-12-09-new-vehicles/02-baja-buggy.png",
+      "contentType": "image/png",
+      "alt": "Four-panel studio sheet of the Class-1 Baja buggy showing the front three-quarter view alongside rear drivetrain, front double-wishbone coilover suspension and cockpit dash close-ups.",
+      "caption": ""
+    },
+    {
+      "id": "ridge10-glider",
+      "fileName": "03-ridge10-glider.png",
+      "path": "../media/3d-art-2026-12-09-new-vehicles/03-ridge10-glider.png",
+      "contentType": "image/png",
+      "alt": "Four-panel studio sheet of the Ridge-10 hang glider showing the three-quarter studio view alongside top sail planform, underside frame rigging and prone harness close-ups.",
+      "caption": ""
+    },
+    {
+      "id": "aerion-s18-plane",
+      "fileName": "04-aerion-s18-plane.png",
+      "path": "../media/3d-art-2026-12-09-new-vehicles/04-aerion-s18-plane.png",
+      "contentType": "image/png",
+      "alt": "Four-panel studio sheet of the Aerion S18 sailplane showing the three-quarter studio view alongside top wing planform, open cockpit instruments and wing airbrake close-ups.",
+      "caption": ""
+    }
+  ],
+  "videos": []
+}
