@@ -4,6 +4,14 @@
   "branch": "main",
   "posts": [
     {
+      "id": "code-review-simulator-2026-12-11-arden-r850",
+      "path": "posts/code-review-simulator-2026-12-11-arden-r850.json",
+      "title": "Arden R850",
+      "project": "Code Review Simulator",
+      "status": "wip",
+      "createdAt": "2026-12-11T18:00:00+01:00"
+    },
+    {
       "id": "conventional-space-fleet-2026-12-11-escape-velocity",
       "path": "posts/conventional-space-fleet-2026-12-11-escape-velocity.json",
       "title": "Escape Velocity",

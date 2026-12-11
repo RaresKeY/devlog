@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "code-review-simulator-2026-12-11-arden-r850",
+  "title": "Arden R850",
+  "project": "Code Review Simulator",
+  "body": "The Arden R850 is now rideable in Quartz County and has its own Motorcycle Riding Lab.",
+  "status": "wip",
+  "tags": [
+    "gameplay"
+  ],
+  "createdAt": "2026-12-11T18:00:00+01:00",
+  "visibility": "public",
+  "images": [
+    {
+      "id": "arden-r850",
+      "fileName": "arden-r850.png",
+      "path": "../media/code-review-simulator-2026-12-11-arden-r850/arden-r850.png",
+      "contentType": "image/png",
+      "alt": "Blue Arden R850 roadster parked by a brick-lined street in Quartz County.",
+      "caption": ""
+    }
+  ],
+  "videos": []
+}
