@@ -1,4 +1,4 @@
-import { displayProject, projectKey, projectOptions, projectSearchText } from "./projects.js?v=20261018-1";
+import { displayProject, projectFilterKey, projectOptions, projectSearchText } from "./projects.js?v=20261211-project-filters";
 
 const RAW_FEED_ROOT = "https://raw.githubusercontent.com/RaresKeY/devlog/main/feed/";
 const IS_LOCAL_PREVIEW = ["localhost", "127.0.0.1", "::1"].includes(window.location.hostname);
@@ -295,7 +295,7 @@ function postSearchText(post) {
 function filteredPosts() {
   return state.posts.filter((post) => {
     const matchesStatus = state.status === "all" || post.status === state.status;
-    const matchesProject = state.project === "all" || projectKey(post.project) === state.project;
+    const matchesProject = state.project === "all" || projectFilterKey(post.project) === state.project;
     const matchesQuery = !state.query || postSearchText(post).includes(state.query);
     return matchesStatus && matchesProject && matchesQuery;
   });

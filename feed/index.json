@@ -383,7 +383,7 @@
       "id": "cad-pro-debian-2026-11-16-gemini-hydrogen-cad",
       "path": "posts/cad-pro-debian-2026-11-16-gemini-hydrogen-cad.json",
       "title": "Gemini Hydrogen CAD",
-      "project": "CAD Pro Debian",
+      "project": "CAD Modeling",
       "status": "build",
       "createdAt": "2026-11-16T16:05:14Z"
     },
@@ -439,7 +439,7 @@
       "id": "cad-pro-debian-2026-10-29-astra-6-pro-cad",
       "path": "posts/cad-pro-debian-2026-10-29-astra-6-pro-cad.json",
       "title": "Astra 6 Pro CAD",
-      "project": "CAD Pro Debian",
+      "project": "CAD Modeling",
       "status": "milestone",
       "createdAt": "2026-10-29T02:02:39Z"
     },

@@ -2,7 +2,7 @@
 
 ## Status
 
-The public backposts use consistent project names and topic tags. The browser groups historical aliases into a single project option, including when a saved feed still contains older names.
+The public backposts use consistent project names and topic tags. The dropdown presents selected projects and broad categories. Cards and full-text search retain project identities, including historical aliases.
 
 ## Source Sync
 
@@ -14,7 +14,7 @@ This spec owns project/tag metadata in `feed/index.json` and `feed/posts/`, proj
 
 Use the actual project or published game title, with consistent capitalization. Keep post IDs, dates, titles, bodies and media references stable when correcting taxonomy. Each index project must exactly match its post.
 
-The browser's identity key normalizes Unicode compatibility forms, case, surrounding whitespace and spaces/hyphens/underscores. Known historical names map to one canonical title. The same identity controls dropdown grouping and filtering; selecting a project includes all its historical aliases. Labels, original names and repository-style slugs remain searchable. Unknown future projects remain available without registering an alias first.
+The browser's identity key normalizes Unicode compatibility forms, case, surrounding whitespace and spaces/hyphens/underscores. Known historical names map to one canonical title. Labels, original names and repository-style slugs remain searchable. The CAD bench posts use the public project label CAD Modeling. Historical post URLs use stable IDs.
 
 | Canonical project | Historical names or scope |
 |---|---|
@@ -29,6 +29,12 @@ The browser's identity key normalizes Unicode compatibility forms, case, surroun
 | Unnamed Card Game | `unnamed-game`. No confirmed owning project or later title is established for this backpost, so it remains separate from The Hollow Signal. |
 
 Other existing projects retain their established titles: AIA Tennis, Asset Showcase Studio, Charge Grid, Charge Knights, Hallowmere, Hold the Line, Jev, Material Atlas, Rogue Diner Coop, Supper Guard, The Hollow Signal, Wheat Sway Lab and World State Simulator.
+
+### Project dropdown
+
+- Code Review Simulator, Conventional Space Fleet, Plug & Prosper and White Approach have dedicated filters.
+- Other cataloged projects appear in Games & Prototypes, 3D Art & Animation or Tools & Experiments. CAD Modeling appears in 3D Art & Animation. Unlisted projects appear under Other Projects until assigned to a category.
+- The dropdown only shows filters with posts. The same category mapping controls the choices and the matching posts. It uses canonical project identities so aliases and slug variants share a filter. Categories limit the feed without replacing a post’s individual project name.
 
 ### Topic tags
 
@@ -45,6 +51,6 @@ Use `ui` for HUDs, icons and diegetic desktops; `spacecraft` for spaceship/fleet
 
 ## Verification
 
-- `deno test tests/projects_test.js` covers mixed historical feeds, shared filter identity, actual-title aliases, legacy search terms, distinct projects and unregistered future projects.
+- `deno test tests/projects_test.js` covers historical aliases, legacy search terms, project identity, dedicated filters, category membership and unregistered future projects.
 - `python3 scripts/check_public_bundle.py` verifies exact index/post agreement and existing schema, media and public-boundary rules.
 - For a backpost correction, compare parsed JSON before/after and confirm only project/tag metadata changed. Check the complete feed in a browser: unique dropdown labels, counts matching all posts in a selected project, project plus status/search combinations, and narrow-screen layout.

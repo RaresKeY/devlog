@@ -1,4 +1,4 @@
-import { displayProject, projectKey, projectOptions, projectSearchText } from "../site/projects.js";
+import { displayProject, projectFilterKey, projectKey, projectOptions, projectSearchText } from "../site/projects.js";
 
 function equal(actual, expected) {
   if (JSON.stringify(actual) !== JSON.stringify(expected)) {
@@ -11,7 +11,7 @@ Deno.test("slug and display-name backposts occupy one option and all match its f
     .map((project) => ({ project }));
   const options = projectOptions(posts);
   equal(options, [["code review simulator", "Code Review Simulator"]]);
-  equal(posts.filter((post) => projectKey(post.project) === options[0][0]).length, 4);
+  equal(posts.filter((post) => projectFilterKey(post.project) === options[0][0]).length, 4);
 });
 
 Deno.test("the fleet has one option across capitalization, whitespace and slug variants", () => {
@@ -27,8 +27,9 @@ Deno.test("actual game titles collect their former repository names", () => {
 });
 
 Deno.test("the run screen and upgrade prototypes share their owning project", () => {
-  equal(projectOptions(["Pebble Run", "Upgrade Loop", "incremental_framework"]
-    .map((project) => ({ project }))), [["incremental framework", "Incremental Framework"]]);
+  const projects = ["Pebble Run", "Upgrade Loop", "incremental_framework"];
+  equal(projects.map(displayProject), projects.map(() => "Incremental Framework"));
+  equal(projectOptions(projects.map((project) => ({ project }))), [["games & prototypes", "Games & Prototypes"]]);
   equal(displayProject("Godot Asset Authoring"), "Code Review Simulator");
 });
 
@@ -48,9 +49,21 @@ Deno.test("separate games stay separate, including an unconfirmed unnamed protot
   equal(new Set(names.map(projectKey)).size, names.length);
 });
 
-Deno.test("unregistered future projects remain visible and consolidate spelling variants", () => {
+Deno.test("unregistered future projects share a filter and keep their identities", () => {
   const options = projectOptions(["New Project", "new-project", "Other Project"].map((project) => ({ project })));
-  equal(options.length, 2);
-  equal(new Set(options.map(([key]) => key)).size, 2);
+  equal(options, [["other projects", "Other Projects"]]);
   equal(projectKey("new-project"), projectKey("New Project"));
+  equal(displayProject("Other Project"), "Other Project");
+});
+
+Deno.test("the dropdown shows only populated categories and featured projects in curated order", () => {
+  const projects = ["CAD Modeling", "Supper Guard", "Texture Budget Lab", "fog-mountain", "plug-charge",
+    "conventional-space-fleet", "CRS", "3d-work", "Moon Sweepers"];
+  const options = projectOptions(projects.map((project) => ({ project })));
+  equal(options.map(([, label]) => label), ["Code Review Simulator", "Conventional Space Fleet", "Plug & Prosper",
+    "White Approach", "Games & Prototypes", "3D Art & Animation", "Tools & Experiments"]);
+  equal(projects.filter((project) => projectFilterKey(project) === "3d art & animation"), ["CAD Modeling", "3d-work"]);
+  equal(projects.filter((project) => projectFilterKey(project) === "games & prototypes"), ["Supper Guard", "Moon Sweepers"]);
+  equal(projects.filter((project) => projectFilterKey(project) === "tools & experiments"), ["Texture Budget Lab"]);
+  equal(displayProject("CAD Modeling"), "CAD Modeling");
 });
