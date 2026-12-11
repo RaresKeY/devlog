@@ -21,6 +21,15 @@
       "caption": "92-second cinematic.",
       "poster": "../media/conventional-space-fleet-2026-12-11-escape-velocity/escape-velocity.jpg",
       "hasAudio": true
+    },
+    {
+      "id": "escape-velocity-wave-cut",
+      "fileName": "csf-escape-velocity-wave-cut.mp4",
+      "path": "../media/conventional-space-fleet-2026-12-11-escape-velocity/csf-escape-velocity-wave-cut.mp4",
+      "contentType": "video/mp4",
+      "caption": "Wave Cut (92 seconds). After an alpine chase, the fighter climbs into orbit, skims past the Sovereign’s rippling drives, and crosses the fleet shield.",
+      "poster": "../media/conventional-space-fleet-2026-12-11-escape-velocity/csf-escape-velocity-wave-cut.jpg",
+      "hasAudio": true
     }
   ]
 }
