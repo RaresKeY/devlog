@@ -4,30 +4,23 @@
   "title": "Escape Velocity",
   "project": "Conventional Space Fleet",
   "body": "A new cinematic from Conventional Space Fleet.",
-  "status": "build",
+  "status": "milestone",
   "tags": [
     "animation",
-    "spacecraft"
+    "spacecraft",
+    "conventional-space-fleet",
+    "trailers"
   ],
   "createdAt": "2026-12-11T05:06:40+01:00",
   "visibility": "public",
   "images": [],
   "videos": [
     {
-      "id": "escape-velocity",
-      "fileName": "escape-velocity.mp4",
-      "path": "../media/conventional-space-fleet-2026-12-11-escape-velocity/escape-velocity.mp4",
-      "contentType": "video/mp4",
-      "caption": "92-second cinematic.",
-      "poster": "../media/conventional-space-fleet-2026-12-11-escape-velocity/escape-velocity.jpg",
-      "hasAudio": true
-    },
-    {
       "id": "escape-velocity-wave-cut",
       "fileName": "csf-escape-velocity-wave-cut.mp4",
       "path": "../media/conventional-space-fleet-2026-12-11-escape-velocity/csf-escape-velocity-wave-cut.mp4",
       "contentType": "video/mp4",
-      "caption": "Wave Cut (92 seconds). After an alpine chase, the fighter climbs into orbit, skims past the Sovereign’s rippling drives, and crosses the fleet shield.",
+      "caption": "",
       "poster": "../media/conventional-space-fleet-2026-12-11-escape-velocity/csf-escape-velocity-wave-cut.jpg",
       "hasAudio": true
     }
