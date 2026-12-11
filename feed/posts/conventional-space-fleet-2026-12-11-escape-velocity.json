@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "conventional-space-fleet-2026-12-11-escape-velocity",
+  "title": "Escape Velocity",
+  "project": "Conventional Space Fleet",
+  "body": "An alpine dogfight leads into a fleet battle in orbit.",
+  "status": "build",
+  "tags": [
+    "animation",
+    "spacecraft"
+  ],
+  "createdAt": "2026-12-11T05:06:40+01:00",
+  "visibility": "public",
+  "images": [],
+  "videos": [
+    {
+      "id": "escape-velocity",
+      "fileName": "escape-velocity.mp4",
+      "path": "../media/conventional-space-fleet-2026-12-11-escape-velocity/escape-velocity.mp4",
+      "contentType": "video/mp4",
+      "caption": "92-second cinematic.",
+      "poster": "../media/conventional-space-fleet-2026-12-11-escape-velocity/escape-velocity.jpg",
+      "hasAudio": true
+    }
+  ]
+}
