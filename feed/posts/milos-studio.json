@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "milos-studio",
+  "title": "Milo’s Studio",
+  "project": "Code Review Simulator",
+  "body": "Milo has a new apron.",
+  "tags": [
+    "environments"
+  ],
+  "status": "wip",
+  "createdAt": "2026-12-12T14:30:00+01:00",
+  "visibility": "public",
+  "images": [
+    {
+      "id": "sale",
+      "path": "../media/milos-studio/sale.png",
+      "fileName": "sale.png",
+      "contentType": "image/png",
+      "caption": "",
+      "alt": "Milo wears a blue apron behind the paint jars, with a bright cable car print on the easel beside him."
+    }
+  ],
+  "videos": []
+}

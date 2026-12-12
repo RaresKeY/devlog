@@ -4,6 +4,14 @@
   "branch": "main",
   "posts": [
     {
+      "id": "milos-studio",
+      "path": "posts/milos-studio.json",
+      "title": "Milo’s Studio",
+      "project": "Code Review Simulator",
+      "status": "wip",
+      "createdAt": "2026-12-12T14:30:00+01:00"
+    },
+    {
       "id": "code-review-simulator-2026-12-11-arden-r850",
       "path": "posts/code-review-simulator-2026-12-11-arden-r850.json",
       "title": "Arden R850",
