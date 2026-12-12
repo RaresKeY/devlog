@@ -1,0 +1,26 @@
+{
+  "title": "Experimenting with 3D Cars",
+  "project": "3D Art",
+  "body": "I’ve been trying out different body shapes, wheels and engine sounds across 29 versions of roadsters, rally cars and coupes. Here’s how four of the roadsters went from bare shells to complete cars.",
+  "tags": [
+    "prototyping",
+    "audio"
+  ],
+  "schemaVersion": 1,
+  "id": "experimenting-with-3d-cars",
+  "status": "wip",
+  "createdAt": "2026-12-12T16:17:39+01:00",
+  "visibility": "public",
+  "images": [],
+  "videos": [
+    {
+      "id": "cars",
+      "fileName": "cars.mp4",
+      "contentType": "video/mp4",
+      "caption": "Roadster studies and slow-motion drive-bys",
+      "path": "../media/experimenting-with-3d-cars/cars.mp4",
+      "poster": "../media/experimenting-with-3d-cars/cars.jpg",
+      "hasAudio": true
+    }
+  ]
+}

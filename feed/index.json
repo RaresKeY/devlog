@@ -4,6 +4,14 @@
   "branch": "main",
   "posts": [
     {
+      "id": "experimenting-with-3d-cars",
+      "path": "posts/experimenting-with-3d-cars.json",
+      "title": "Experimenting with 3D Cars",
+      "project": "3D Art",
+      "status": "wip",
+      "createdAt": "2026-12-12T16:17:39+01:00"
+    },
+    {
       "id": "milos-studio",
       "path": "posts/milos-studio.json",
       "title": "Milo’s Studio",
