@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "the-world-down-below-2026-12-13-trailer",
+  "title": "The World Down Below",
+  "project": "The World Down Below",
+  "body": "[Watch on YouTube](https://www.youtube.com/watch?v=2vo3fsY2Hxc)",
+  "status": "milestone",
+  "tags": [
+    "environments"
+  ],
+  "createdAt": "2026-12-13T02:34:21+01:00",
+  "visibility": "public",
+  "images": [],
+  "videos": [
+    {
+      "id": "trailer",
+      "fileName": "the-world-down-below-trailer.mp4",
+      "path": "../media/the-world-down-below-2026-12-13-trailer/the-world-down-below-trailer.mp4",
+      "contentType": "video/mp4",
+      "caption": "Trailer",
+      "poster": "../media/the-world-down-below-2026-12-13-trailer/poster.jpg",
+      "hasAudio": true
+    }
+  ]
+}
