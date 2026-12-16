@@ -18,7 +18,35 @@
       "contentType": "image/png",
       "alt": "Three-quarter studio view of the petrol-blue Arden R850 Sport motorcycle with gold forks, grooved tires and fine gold lines around the rims.",
       "caption": ""
+    },
+    {
+      "id": "cockpit",
+      "fileName": "cockpit.png",
+      "path": "../media/asset-workshop-2026-12-16-arden-r850-sport/cockpit.png",
+      "contentType": "image/png",
+      "alt": "The round tachometer and digital speed display above the striped tank and brushed fuel cap.",
+      "caption": ""
+    },
+    {
+      "id": "left-rear",
+      "fileName": "left_rear.png",
+      "path": "../media/asset-workshop-2026-12-16-arden-r850-sport/left_rear.png",
+      "contentType": "image/png",
+      "alt": "Left rear view of the Arden showing the indicators, R 850 plate, rear tire tread and gold drive chain.",
+      "caption": ""
     }
   ],
-  "videos": []
+  "videos": [
+    {
+      "id": "turntable",
+      "loop": true,
+      "fileName": "turntable.mp4",
+      "path": "../media/asset-workshop-2026-12-16-arden-r850-sport/turntable.mp4",
+      "poster": "../media/asset-workshop-2026-12-16-arden-r850-sport/poster.jpg",
+      "contentType": "video/mp4",
+      "caption": "Arden R850 Sport · 360°",
+      "hasAudio": false
+    }
+  ],
+  "featuredVideo": true
 }
