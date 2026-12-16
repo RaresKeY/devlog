@@ -1,0 +1,24 @@
+{
+  "title": "Arden R850 Sport",
+  "project": "Asset Workshop",
+  "body": "The Arden R850’s tires looked almost slick in close-ups. The mesh skipped over parts of the narrow grooves, so I rebuilt the tread to follow both walls of each groove.\n\nFor this studio version, I added midnight stripes and champagne pinstripes to the petrol-blue tank and front fender. A thin line around each rim picks up the gold of the forks.",
+  "tags": [
+    "3d-art"
+  ],
+  "schemaVersion": 1,
+  "id": "asset-workshop-2026-12-16-arden-r850-sport",
+  "createdAt": "2026-12-16T09:44:22+01:00",
+  "status": "wip",
+  "visibility": "public",
+  "images": [
+    {
+      "id": "arden-r850-sport",
+      "fileName": "arden-r850-sport.png",
+      "path": "../media/asset-workshop-2026-12-16-arden-r850-sport/arden-r850-sport.png",
+      "contentType": "image/png",
+      "alt": "Three-quarter studio view of the petrol-blue Arden R850 Sport motorcycle with gold forks, grooved tires and fine gold lines around the rims.",
+      "caption": ""
+    }
+  ],
+  "videos": []
+}

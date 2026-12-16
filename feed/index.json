@@ -4,6 +4,14 @@
   "branch": "main",
   "posts": [
     {
+      "id": "asset-workshop-2026-12-16-arden-r850-sport",
+      "path": "posts/asset-workshop-2026-12-16-arden-r850-sport.json",
+      "title": "Arden R850 Sport",
+      "project": "Asset Workshop",
+      "status": "wip",
+      "createdAt": "2026-12-16T09:44:22+01:00"
+    },
+    {
       "id": "the-world-down-below-2026-12-13-trailer",
       "path": "posts/the-world-down-below-2026-12-13-trailer.json",
       "title": "The World Down Below",
