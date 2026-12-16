@@ -616,52 +616,46 @@ a {
   background: #ebe4da;
 }
 
-.media-button {
-  display: block;
-  width: 100%;
-  padding: 0;
-  border: 0;
-  background: #e7dfd4;
-  cursor: zoom-in;
-}
-
-.media-gallery img,
+.media-button,
 .media-gallery video {
   display: block;
   width: 100%;
   max-height: 620px;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
   background: #16131a;
 }
 
-.media-gallery img.contain {
-  object-fit: contain;
+.media-button {
+  min-height: 0;
+  aspect-ratio: 16 / 9;
+  padding: 0;
+  border: 0;
+  cursor: zoom-in;
 }
 
+.media-gallery img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.media-gallery img.contain,
+.media-gallery.featured-four > figure:first-child img,
+.media-gallery.lineup-five img,
 .media-gallery video {
-  aspect-ratio: auto;
   object-fit: contain;
 }
 
+.media-gallery.featured-four > figure:first-child .media-button,
+.media-gallery.lineup-five .media-button,
 .media-gallery.featured-video video {
   max-height: none;
 }
 
-.media-gallery.featured-four > figure:first-child img {
-  max-height: none;
-  object-fit: contain;
-}
-
-.media-gallery.featured-four > figure:not(:first-child) img,
-.media-gallery.featured-video img {
+.media-gallery.featured-four > figure:not(:first-child) .media-button,
+.media-gallery.featured-video .media-button,
+.media-gallery.lineup-five .media-button {
   aspect-ratio: 1;
-}
-
-.media-gallery.lineup-five img {
-  max-height: none;
-  aspect-ratio: 1;
-  object-fit: contain;
 }
 
 .media-gallery figcaption {
@@ -830,6 +824,23 @@ a {
   width: 100%;
   max-height: calc(100vh - 120px);
   object-fit: contain;
+}
+
+.lightbox-status {
+  display: grid;
+  justify-items: center;
+  gap: 16px;
+  padding: 56px 16px 32px;
+  text-align: center;
+}
+
+.lightbox-status button {
+  padding: 10px 18px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--paper);
+  color: var(--night);
+  cursor: pointer;
 }
 
 .lightbox p {

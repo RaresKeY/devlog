@@ -490,7 +490,7 @@ function createMedia(post) {
       image.loading = "lazy";
       if (/(?:contact|character)[-_ ]sheet/i.test(item.fileName)) image.className = "contain";
       button.append(image);
-      button.addEventListener("click", () => openLightbox(url, item.alt, caption));
+      button.addEventListener("click", () => openLightbox(image, caption));
       figure.append(button);
       if (caption.trim()) figure.append(makeCaption(caption));
     } else {
@@ -526,24 +526,55 @@ function makeCaption(text) {
   return caption;
 }
 
-function openLightbox(url, alt, caption) {
-  const image = elements.lightbox.querySelector("img");
-  image.src = url;
-  image.alt = alt;
-  const description = elements.lightbox.querySelector("p");
+function openLightbox(image, caption) {
+  const dialog = elements.lightbox;
+  const button = image.parentElement;
+  const description = dialog.querySelector("p");
+  const status = dialog.querySelector(".lightbox-status");
+  const retry = status.querySelector("button");
+
+  function updateStatus() {
+    image.hidden = !image.naturalWidth;
+    status.hidden = !image.hidden;
+    if (status.hidden) return;
+    status.querySelector("span").textContent = image.complete
+      ? "Image unavailable. If the post changed, reload the page."
+      : "Loading image…";
+    retry.hidden = !image.complete;
+  }
+
+  function retryImage() {
+    image.src = image.src;
+    updateStatus();
+  }
+
+  // The gallery already has the full image. Its URL may disappear after a post edit.
+  image.addEventListener("load", updateStatus);
+  image.addEventListener("error", updateStatus);
+  retry.addEventListener("click", retryImage);
+  if (!image.naturalWidth) image.loading = "eager";
+  dialog.insertBefore(image, description);
+  updateStatus();
   description.textContent = caption;
   description.hidden = !caption.trim();
-  if (typeof elements.lightbox.showModal === "function") {
-    elements.lightbox.showModal();
-  } else {
-    elements.lightbox.setAttribute("open", "");
-  }
+  dialog.addEventListener("close", () => {
+    image.removeEventListener("load", updateStatus);
+    image.removeEventListener("error", updateStatus);
+    retry.removeEventListener("click", retryImage);
+    image.hidden = false;
+    button.append(image);
+  }, { once: true });
+
+  if (typeof dialog.showModal === "function") dialog.showModal();
+  else dialog.setAttribute("open", "");
 }
 
 function closeLightbox() {
   if (typeof elements.lightbox.close === "function") elements.lightbox.close();
-  else elements.lightbox.removeAttribute("open");
-  elements.lightbox.querySelector("img").removeAttribute("src");
+  else {
+    elements.lightbox.removeAttribute("open");
+    elements.lightbox.dispatchEvent(new Event("close"));
+  }
 }
 
 function renderMarkdown(markdown) {
