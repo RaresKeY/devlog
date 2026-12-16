@@ -12,41 +12,37 @@
   "visibility": "public",
   "images": [
     {
-      "id": "arden-r850-sport",
-      "fileName": "arden-r850-sport.png",
-      "path": "../media/asset-workshop-2026-12-16-arden-r850-sport/arden-r850-sport.png",
+      "id": "three-quarter",
+      "fileName": "three-quarter.png",
+      "path": "../media/asset-workshop-2026-12-16-arden-r850-sport/three-quarter.png",
       "contentType": "image/png",
       "alt": "Three-quarter studio view of the petrol-blue Arden R850 Sport motorcycle with gold forks, grooved tires and fine gold lines around the rims.",
       "caption": ""
     },
     {
-      "id": "cockpit",
-      "fileName": "cockpit.png",
-      "path": "../media/asset-workshop-2026-12-16-arden-r850-sport/cockpit.png",
+      "id": "side-profile",
+      "fileName": "side-profile.png",
+      "path": "../media/asset-workshop-2026-12-16-arden-r850-sport/side-profile.png",
       "contentType": "image/png",
-      "alt": "The round tachometer and digital speed display above the striped tank and brushed fuel cap.",
+      "alt": "Right side of the Arden R850 Sport showing the striped tank, black trellis frame and brushed silver exhaust.",
       "caption": ""
     },
     {
-      "id": "left-rear",
-      "fileName": "left_rear.png",
-      "path": "../media/asset-workshop-2026-12-16-arden-r850-sport/left_rear.png",
+      "id": "engine",
+      "fileName": "engine.png",
+      "path": "../media/asset-workshop-2026-12-16-arden-r850-sport/engine.png",
       "contentType": "image/png",
-      "alt": "Left rear view of the Arden showing the indicators, R 850 plate, rear tire tread and gold drive chain.",
+      "alt": "Close-up of the 850 engine cover, black frame tubes and bronze exhaust headers.",
+      "caption": ""
+    },
+    {
+      "id": "front-wheel",
+      "fileName": "front-wheel.png",
+      "path": "../media/asset-workshop-2026-12-16-arden-r850-sport/front-wheel.png",
+      "contentType": "image/png",
+      "alt": "Front wheel with a drilled brake disc, gold caliper and grooved tire beneath the pinstriped fender.",
       "caption": ""
     }
   ],
-  "videos": [
-    {
-      "id": "turntable",
-      "loop": true,
-      "fileName": "turntable.mp4",
-      "path": "../media/asset-workshop-2026-12-16-arden-r850-sport/turntable.mp4",
-      "poster": "../media/asset-workshop-2026-12-16-arden-r850-sport/poster.jpg",
-      "contentType": "video/mp4",
-      "caption": "Arden R850 Sport · 360°",
-      "hasAudio": false
-    }
-  ],
-  "featuredVideo": true
+  "videos": []
 }
