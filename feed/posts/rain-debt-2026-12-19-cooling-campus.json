@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "rain-debt-2026-12-19-cooling-campus",
+  "title": "From one GPU to a lake-sized cooling system",
+  "project": "Rain Debt",
+  "body": "Rain Debt starts with pouring vials of mountain lake water into a single old GPU. From there, you scale up power, piping, compute hardware, and cooling capacity until you can evaporate the whole lake.\n\nThe screenshots show a workstation assembled from five parts at the lodge ESD bench, a shoreline campus with server racks and coolant loops, and a late-game waterspout drawing 200k L/s from the retreating basin. Rain Debt is an offline first-person game built in Godot 4.7.",
+  "status": "wip",
+  "tags": [
+    "gameplay",
+    "godot",
+    "environments"
+  ],
+  "createdAt": "2026-12-19T09:31:00+01:00",
+  "visibility": "public",
+  "images": [
+    {
+      "id": "campus",
+      "fileName": "campus.png",
+      "path": "../media/rain-debt-2026-12-19-cooling-campus/campus.png",
+      "contentType": "image/png",
+      "alt": "First-person view of a Rain Debt shoreline cooling plant with the steaming starter GPU, evaporators, a four-PC server rack, a glowing compute core, copper coolant hoses and the waterspout in the mountain lake behind it.",
+      "caption": "Shoreline cooling campus running at 200.2k L/s"
+    },
+    {
+      "id": "pour",
+      "fileName": "pour.png",
+      "path": "../media/rain-debt-2026-12-19-cooling-campus/pour.png",
+      "contentType": "image/png",
+      "alt": "First-person view pouring a blue sample vial of lake water into the single old GPU tower on a foundation pad by the shore.",
+      "caption": "Starting out with a sample vial and one old GPU"
+    },
+    {
+      "id": "assembly",
+      "fileName": "assembly.png",
+      "path": "../media/rain-debt-2026-12-19-cooling-campus/assembly.png",
+      "contentType": "image/png",
+      "alt": "Lodge ESD assembly bench showing a finished five-part workstation ready to be packed and placed on a foundation or in a rack.",
+      "caption": "Assembling a workstation at the lodge ESD bench"
+    },
+    {
+      "id": "waterspout",
+      "fileName": "waterspout.png",
+      "path": "../media/rain-debt-2026-12-19-cooling-campus/waterspout.png",
+      "contentType": "image/png",
+      "alt": "Late-game waterspout structure standing in the half-drained mountain lake basin, pulling water up a central column and feeding a pipe back to shore at 200k L/s.",
+      "caption": "Late-game waterspout draining the mountain lake"
+    }
+  ],
+  "videos": []
+}

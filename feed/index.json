@@ -4,6 +4,14 @@
   "branch": "main",
   "posts": [
     {
+      "id": "rain-debt-2026-12-19-cooling-campus",
+      "path": "posts/rain-debt-2026-12-19-cooling-campus.json",
+      "title": "From one GPU to a lake-sized cooling system",
+      "project": "Rain Debt",
+      "status": "wip",
+      "createdAt": "2026-12-19T09:31:00+01:00"
+    },
+    {
       "id": "the-arden-2026-12-19-music-video",
       "path": "posts/the-arden-2026-12-19-music-video.json",
       "title": "The Arden music video",
