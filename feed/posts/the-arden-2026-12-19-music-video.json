@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "the-arden-2026-12-19-music-video",
+  "title": "The Arden music video",
+  "project": "The Arden",
+  "body": "I finished the 48 fps music video for The Arden, set to \"Crypt Whispers\". A riderless Arden R850 Sport follows a wet forest road into a flooded, candlelit chapel, passes a stone angel and circling spirits beneath a stained-glass rose window that assembles ahead of the bike and breaks apart, then rides out into morning mist.\n\nI rendered the film offscreen in a custom C++20/OpenGL 4.5 EGL pipeline with audio-reactive lighting, volumetric fog, translucent layered spirits, wet reflections, and matched camera dissolves between shots. The bike came from Code Review Simulator, and the chapel and sculpture assets came from Graves.",
+  "status": "milestone",
+  "tags": [
+    "3d-art",
+    "music"
+  ],
+  "createdAt": "2026-12-19T09:21:00+01:00",
+  "visibility": "public",
+  "images": [],
+  "videos": [
+    {
+      "id": "the-arden-music-video",
+      "fileName": "the-arden-music-video.mp4",
+      "path": "../media/the-arden-2026-12-19-music-video/the-arden-music-video.mp4",
+      "contentType": "video/mp4",
+      "caption": "The Arden, set to Crypt Whispers",
+      "poster": "../media/the-arden-2026-12-19-music-video/the-arden-poster.jpg",
+      "hasAudio": true
+    }
+  ]
+}

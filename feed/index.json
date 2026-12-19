@@ -4,6 +4,14 @@
   "branch": "main",
   "posts": [
     {
+      "id": "the-arden-2026-12-19-music-video",
+      "path": "posts/the-arden-2026-12-19-music-video.json",
+      "title": "The Arden music video",
+      "project": "The Arden",
+      "status": "milestone",
+      "createdAt": "2026-12-19T09:21:00+01:00"
+    },
+    {
       "id": "asset-workshop-2026-12-16-arden-r850-sport",
       "path": "posts/asset-workshop-2026-12-16-arden-r850-sport.json",
       "title": "Arden R850 Sport",
