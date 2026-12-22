@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "rain-debt-2026-12-22-upcoming-release",
+  "title": "Getting Rain Debt ready for release",
+  "project": "Rain Debt",
+  "body": "Rain Debt is heading toward an upcoming release.\n\nThis screenshot shows the early shoreline cooling loop after the latest pass on opening guidance and HUD icons. You start by pouring lake water from a sample vial into a single old GPU, then wire up a shore pump, piping, and a steaming evaporator on a foundation pad to bring the tower up to 150 L/s. The hotbar and tank indicator now use painted icons derived from the live 3D models alongside updated prompts for the first build.",
+  "status": "wip",
+  "tags": [
+    "gameplay",
+    "ui",
+    "godot"
+  ],
+  "createdAt": "2026-12-22T13:10:00+01:00",
+  "visibility": "public",
+  "images": [
+    {
+      "id": "shoreline-loop",
+      "fileName": "shoreline-loop.jpg",
+      "path": "../media/rain-debt-2026-12-22-upcoming-release/shoreline-loop.jpg",
+      "contentType": "image/jpeg",
+      "alt": "First-person view on a mountain lake shore in Rain Debt, holding an H2O vial while looking at a shore pump piped to a steaming evaporator and the starter GPU tower on a foundation pad, with painted HUD icons.",
+      "caption": ""
+    }
+  ],
+  "videos": []
+}

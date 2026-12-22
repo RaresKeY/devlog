@@ -4,6 +4,14 @@
   "branch": "main",
   "posts": [
     {
+      "id": "rain-debt-2026-12-22-upcoming-release",
+      "path": "posts/rain-debt-2026-12-22-upcoming-release.json",
+      "title": "Getting Rain Debt ready for release",
+      "project": "Rain Debt",
+      "status": "wip",
+      "createdAt": "2026-12-22T13:10:00+01:00"
+    },
+    {
       "id": "rain-debt-2026-12-19-cooling-campus",
       "path": "posts/rain-debt-2026-12-19-cooling-campus.json",
       "title": "From one GPU to a lake-sized cooling system",
